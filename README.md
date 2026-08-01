@@ -1,9 +1,45 @@
 # Health Choice Essential
 
-HealthChoiceEssential.com is a US-based online store focused on providing high-quality medical supplies, health support products, and everyday wellness essentials.
+Welcome to the official GitHub repository for **HealthChoiceEssential.com**, a USA-based online store specializing in trusted medical supplies, respiratory protection, health support products, and wellness essentials.
 
-Our mission is to make reliable, practical, and affordable healthcare products accessible for home and personal use. We focus on comfort, functionality, and quality to support better health and daily well-being.
+## About Us
 
-🌐 Official Website: https://healthchoiceessential.com/
+Health Choice Essential provides high-quality products designed to support everyday health, workplace safety, and personal wellness.
 
-This repository represents the Health Choice Essential brand.
+Our product categories include:
+
+- NIOSH Approved N95 Masks Made in USA
+- KN95 Face Masks
+- KF94 Face Masks
+- Medical Supplies
+- Reading Glasses
+- Wrist Braces
+- Posture Correctors
+- Back Support Products
+- Wellness Essentials
+
+## Repository Purpose
+
+This repository serves as a public resource for:
+
+- Product documentation
+- Buying guides
+- Product specifications
+- Frequently Asked Questions
+- Educational resources
+- Safety information
+- Product comparisons
+
+## Website
+
+https://healthchoiceessential.com
+
+## Contact
+
+Website: https://healthchoiceessential.com
+
+Email: contact@healthchoiceessential.com
+
+## License
+
+© Health Choice Essential. All rights reserved.
